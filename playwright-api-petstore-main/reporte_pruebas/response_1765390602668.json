@@ -1,0 +1,8 @@
+{
+  "id": 1,
+  "petId": 0,
+  "quantity": 1,
+  "shipDate": "2025-12-10T17:52:40.161+0000",
+  "status": "placed",
+  "complete": true
+}
